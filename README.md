@@ -14,26 +14,26 @@ Connect SQL database to Jupyter Notebook.
 
 **Dataset Information**
 The dataset contains customer details such as:
-           *CustomerID
-           *Gender 
-           *SeniorCitizen
-           *Partner
-           *Dependents
-           *Tenure
-           *PhoneService
-           *MultipleLines
-           *InternetService
-           *OnlineSecurity
-           *OnlineBackup
-           *DeviceProtection
-           *TechSupport
-           *StreamingTV
-           *StreamingMovies
-           *Contract
-           *PaperlessBilling
-           *PaymentMethodMonthlyCharges
-           *TotalCharges
-           *Churn
+           1. CustomerID
+           2. Gender 
+           3. SeniorCitizen
+           4. Partner
+           5. Dependents
+           6. Tenure
+           7. PhoneService
+           8. MultipleLines
+           9. InternetService
+           10. OnlineSecurity
+           11. OnlineBackup
+           12. DeviceProtection
+           13. TechSupport
+           14. StreamingTV
+           15. StreamingMovies
+           16. Contract
+           17. PaperlessBilling
+           18. PaymentMethodMonthlyCharges
+           19. TotalCharges
+           20. Churn
 
 **Tools & Technologies Used**
           * SQL
